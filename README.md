@@ -35,8 +35,6 @@ This work is a novel approach for detecting duplicate records in the context of 
 
 
 
-### New CSE Project : [Rainfall Prediction Project](https://github.com/Vatshayan/B.tech-Project-Rainfall-Predication-in-India)
 
-### Youtube Explanation : https://www.youtube.com/watch?v=_b_7sjDpuC0
 
 
